@@ -1,0 +1,13 @@
+{"timestamp": "2024-01-15T10:00:00Z", "user_id": "alice", "ip_address": "1.2.3.4", "country": "US", "device_id": "dev-a"}
+{"timestamp": "2024-01-15T10:10:00Z", "user_id": "alice", "ip_address": "5.6.7.8", "country": "RU", "device_id": "dev-b"}
+{"timestamp": "2024-01-15T10:00:00Z", "user_id": "bob", "ip_address": "10.0.0.1", "country": "UK", "device_id": "dev-c"}
+{"timestamp": "2024-01-15T10:00:05Z", "user_id": "bob", "ip_address": "10.0.0.1", "country": "UK", "device_id": "dev-c"}
+{"timestamp": "2024-01-15T10:00:10Z", "user_id": "bob", "ip_address": "10.0.0.1", "country": "UK", "device_id": "dev-c"}
+{"timestamp": "2024-01-15T10:00:15Z", "user_id": "bob", "ip_address": "10.0.0.1", "country": "UK", "device_id": "dev-c"}
+{"timestamp": "2024-01-15T10:00:20Z", "user_id": "bob", "ip_address": "10.0.0.1", "country": "UK", "device_id": "dev-c"}
+{"timestamp": "2024-01-15T10:00:00Z", "user_id": "carol", "ip_address": "20.0.0.1", "country": "DE", "device_id": "dev-x"}
+{"timestamp": "2024-01-15T10:00:30Z", "user_id": "dave", "ip_address": "20.0.0.1", "country": "DE", "device_id": "dev-y"}
+{"timestamp": "2024-01-15T10:01:00Z", "user_id": "eve", "ip_address": "20.0.0.1", "country": "DE", "device_id": "dev-z"}
+{"timestamp": "2024-01-15T10:00:00Z", "user_id": "frank", "ip_address": "30.0.0.1", "country": "JP", "device_id": "dev-1"}
+{"timestamp": "2024-01-15T10:00:30Z", "user_id": "frank", "ip_address": "30.0.0.2", "country": "JP", "device_id": "dev-2"}
+{"timestamp": "2024-01-15T10:01:00Z", "user_id": "frank", "ip_address": "30.0.0.3", "country": "JP", "device_id": "dev-3"}
